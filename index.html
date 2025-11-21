@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pediatrics & Nutritional Diseases - Pathology</title>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet"/>
+    <style>
+        body {
+            font-family: 'Indie Flower', cursive;
+            background-color: #ffffff;
+            margin: 30px;
+            padding: 20px;
+            background-image: linear-gradient(to bottom, #e8f0fe, #ffffff);
+            direction: ltr;
+            color: #37474f;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 25px;
+            border: 3px solid #ff6f61;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            background-color: #fffde7;
+            text-align: left;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px dashed #ffca28;
+        }
+        .doctor-name {
+            color: #d81b60;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .group-link {
+            display: inline-block;
+            background-color: #0288d1;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 14px;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+        .group-link:hover {
+            background-color: #0268a8;
+        }
+        h1 {
+            color: #d81b60;
+            text-align: center;
+            font-size: 18px;
+            text-decoration: underline wavy #ffca28;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #0288d1;
+            font-size: 16px;
+            margin: 20px 0 10px;
+            border-bottom: 2px dashed #26a69a;
+        }
+        h3 {
+            color: #7b1fa2;
+            font-size: 14px;
+            margin: 15px 0 10px;
+        }
+        h4 {
+            color: #388e3c;
+            font-size: 14px;
+            margin: 10px 0;
+        }
+        p, li {
+            color: #37474f;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+        .emphasis {
+            color: #c2185b;
+            font-weight: bold;
+            background-color: #fce4ec;
+            padding: 3px 6px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: #fff9c4;
+            padding: 10px;
+            border-left: 5px solid #fbc02d;
+            margin: 10px 0;
+            border-radius: 5px;
+            text-align: left;
+            font-size: 12px;
+        }
+        .page-ref {
+            color: #e64a19;
+            font-style: italic;
+            font-size: 11px;
+            margin-bottom: 10px;
+            display: block;
+            text-align: left;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background-color: #e8f5e9;
+            direction: ltr;
+            text-align: left;
+            font-size: 12px;
+        }
+        th {
+            background-color: #4caf50;
+            color: white;
+            padding: 12px;
+            font-size: 12px;
+        }
+        td {
+            border: 1px solid #c8e6c9;
+            padding: 10px;
+            color: #37474f;
+            font-size: 12px;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 30px;
+        }
+        ul li::before {
+            content: "• ";
+            color: #ff6f61;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 12px;
+        }
+        .clinical-box {
+            background-color: #e3f2fd;
+            border-left: 5px solid #2196f3;
+            padding: 10px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        .clinical-box h4 {
+            color: #1565c0;
+            margin-top: 0;
+        }
+        .yield-box {
+            background-color: #f3e5f5;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 5px solid #7b1fa2;
+        }
+        .mechanism-box {
+            background-color: #e8f5e9;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 5px solid #388e3c;
+        }
+        .note-box {
+            background-color: #fff3e0;
+            border-left: 5px solid #ff9800;
+            padding: 10px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        ol {
+            margin: 10px 0;
+            padding-left: 30px;
+        }
+        ol li {
+            margin-bottom: 8px;
+        }
+        .telegram-ref {
+            text-align: center;
+            color: #0288d1;
+            font-size: 11px;
+            margin: 5px 0;
+        }
+        .mnemonic-box {
+            background-color: #e1f5fe;
+            border-left: 5px solid #0288d1;
+            padding: 10px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Custom Header with Name and Group Link -->
+        <div class="header">
+            <div class="doctor-name">ASLAMI HIGH-YIELD</div>
+            <h1>🩺 Pediatrics & Nutritional Diseases - Pathology</h1>
+            <a href="https://t.me/nmle_temporary" class="group-link">📚 Join Our Study Group on Telegram</a>
+        </div>
+
+        <!-- CHAPTER CONTENTS -->
+        <h2>📘 CHAPTER CONTENTS</h2>
+        <p class="page-ref">📄 Page 1</p>
+        <p class="telegram-ref">https://t.me/nmle_temporary</p>
+
+        <h3>🔹 Contents Overview:</h3>
+        <ul>
+            <li>PEDIATRIC DEVELOPMENTAL DISORDERS</li>
+            <li>RESPIRATORY DISTRESS SYNDROME</li>
+            <li>NECROTIZING ENTEROCOLITIS</li>
+            <li>FETAL HYDROPS</li>
+            <li>PEDIATRIC TUMORS</li>
+            <li>ENVIRONMENTAL DISEASES</li>
+            <li>TOXICOLOGY & POISONING</li>
+            <li>DRUG INJURIES & ADVERSE EFFECTS</li>
+            <li>PHYSICAL INJURY & BURNS</li>
+            <li>NUTRITIONAL DEFICIENCIES</li>
+            <li>VITAMIN DEFICIENCIES</li>
+            <li>OBESITY & METABOLIC SYNDROME</li>
+            <li>OBESITY DRUGS</li>
+        </ul>
+
+        <!-- PEDIATRIC DEVELOPMENTAL DISORDERS -->
+        <h2>📘 PEDIATRIC DEVELOPMENTAL DISORDERS</h2>
+        <p class="page-ref">📄 Page 1</p>
+        <p class="telegram-ref">https://t.me/nmle_temporary</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <div class="mechanism-box">
+            <h4>Key Definitions</h4>
+            <p><span class="emphasis">► Disruption:</span> secondary destruction of previously normal organ/body region</p>
+            <p><span class="emphasis">► Deformation:</span> extrinsic disturbance of development (most common cause: uterine constraint)</p>
+            <p><span class="emphasis">► Malformation syndrome:</span> several defects not explained by single morphogenesis error</p>
+        </div>
+
+        <h4>I. Intrauterine Development Phases</h4>
+        <ol>
+            <li><span class="emphasis">Embryonic period:</span> first 9 weeks of pregnancy</li>
+            <li><span class="emphasis">Fetal period:</span> terminates at birth</li>
+        </ol>
+
+        <h4>II. Teratogenesis Sensitivity</h4>
+        <ul>
+            <li>Peak susceptibility: 3rd to 9th weeks (peak: 4th-5th weeks)</li>
+            <li>Organs being crafted from germ-cell layers during this period</li>
+        </ul>
+
+        <h4>III. Prematurity & Complications</h4>
+        <ul>
+            <li><span class="emphasis">Prematurity:</span> gestational age <37 weeks (2nd most common neonatal mortality cause)</li>
+            <li>Complications in preterm infants:
+                <ul>
+                    <li>Respiratory distress syndrome (hyaline membrane disease)</li>
+                    <li>Necrotizing enterocolitis</li>
+                    <li>Sepsis</li>
+                    <li>Intraventricular and germinal matrix hemorrhage</li>
+                    <li>Developmental delay (long-term)</li>
+                </ul>
+            </li>
+        </ul>
+
+        <div class="note-box">
+            <h4>💡 Note</h4>
+            <p>Fetal growth restriction can result from fetal, maternal, or placental abnormalities.</p>
+        </div>
+
+        <!-- RESPIRATORY DISTRESS SYNDROME -->
+        <h2>📘 RESPIRATORY DISTRESS SYNDROME (RDS)</h2>
+        <p class="page-ref">📄 Page 1</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <div class="yield-box">
+            <h4>RDS Overview</h4>
+            <ul>
+                <li>Most common cause of respiratory distress in newborns</li>
+                <li>Also called <span class="emphasis">hyaline membrane disease</span></li>
+                <li>Incidence: 60% at <28 weeks, 30% at 28-34 weeks, <5% at >34 weeks</li>
+            </ul>
+        </div>
+
+        <h4>I. Pathophysiology</h4>
+        <ul>
+            <li>Fundamental defect: immature lung cannot synthesize sufficient surfactant</li>
+            <li>Surfactant complex: surface-active phospholipids (dipalmitoylphosphatidylcholine) + surfactant-associated proteins</li>
+            <li>Synthesized by <span class="emphasis">type II pneumocytes</span></li>
+            <li>Corticosteroids stimulate surfactant formation</li>
+        </ul>
+
+        <h4>II. Morphology & Risk Factors</h4>
+        <ul>
+            <li>Lungs: normal size but heavy and relatively airless</li>
+            <li>Eosinophilic hyaline membranes line respiratory bronchioles, alveolar ducts, alveoli</li>
+            <li>Labor increases surfactant synthesis → C-section before labor increases RDS risk</li>
+        </ul>
+
+        <h4>III. Treatment & Complications</h4>
+        <ul>
+            <li>Treatment: prophylactic steroids, surfactant therapy, improved ventilation</li>
+            <li>Complications in survivors:
+                <ul>
+                    <li>Patent ductus arteriosus</li>
+                    <li>Intraventricular hemorrhage</li>
+                    <li>Necrotizing enterocolitis</li>
+                </ul>
+            </li>
+        </ul>
+
+        <div class="mnemonic-box">
+            <h4>🅰️ Mnemonic: RDS Risk Factors</h4>
+            <p><span class="emphasis">PREMATURE:</span></p>
+            <p>P - Premature birth</p>
+            <p>R - Respiratory insufficiency</p>
+            <p>E - Early gestational age</p>
+            <p>M - Male gender (slightly higher risk)</p>
+            <p>A - Asphyxia</p>
+            <p>T - Type II cell immaturity</p>
+            <p>U - Uncontrolled maternal diabetes</p>
+            <p>R - Rapid labor (decreased surfactant)</p>
+            <p>E - Elective C-section without labor</p>
+        </div>
+
+        <!-- NECROTIZING ENTEROCOLITIS -->
+        <h2>📘 NECROTIZING ENTEROCOLITIS (NEC)</h2>
+        <p class="page-ref">📄 Page 2</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <h4>I. NEC Characteristics</h4>
+        <ul>
+            <li>Most common in premature infants (incidence inversely proportional to gestational age)</li>
+            <li>Location: terminal ileum, cecum, right colon</li>
+            <li>Gross appearance: gangrenous areas</li>
+            <li>Complications: bowel perforation, septic shock</li>
+        </ul>
+
+        <h4>II. Clinical Presentation</h4>
+        <ul>
+            <li>Bloody stools</li>
+            <li>Abdominal distention</li>
+            <li>Circulatory collapse</li>
+            <li>Radiographs: gas in intestinal wall (<span class="emphasis">pneumatosis intestinalis</span>)</li>
+        </ul>
+
+        <!-- FETAL HYDROPS -->
+        <h2>📘 FETAL HYDROPS</h2>
+        <p class="page-ref">📄 Page 2</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <div class="mechanism-box">
+            <h4>Fetal Hydrops Definition</h4>
+            <p><span class="emphasis">Fetal hydrops:</span> accumulation of edema fluid in fetus during intrauterine growth</p>
+        </div>
+
+        <h4>I. Immune Hydrops</h4>
+        <ul>
+            <li>Antibody-induced hemolytic disease from blood group incompatibility</li>
+            <li>ABO hemolytic disease: group A/B infants born to group O mothers</li>
+            <li>Anti-A and anti-B isohemagglutinins in group O mothers usually IgM (don't cross placenta)</li>
+        </ul>
+
+        <div class="note-box">
+            <h4>💡 Note</h4>
+            <p>Rh-negative mothers receive Rh immune globulin (RhIg) at 28 weeks and within 72 hours after delivery of Rh-positive baby.</p>
+        </div>
+
+        <h4>II. Nonimmune Hydrops Causes</h4>
+        <ul>
+            <li>Cardiovascular defects</li>
+            <li>Chromosomal anomalies (Turner syndrome 45,X, trisomies 21 and 18)</li>
+            <li>Fetal anemia → erythroblastosis fetalis (circulating immature erythroid precursors)</li>
+            <li><span class="emphasis">Homozygous α-thalassemia:</span> most common cause</li>
+            <li>Parvovirus B19 transplacental infection</li>
+        </ul>
+
+        <!-- PEDIATRIC TUMORS -->
+        <h2>📘 PEDIATRIC TUMORS</h2>
+        <p class="page-ref">📄 Page 2-3</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <h4>I. Common Pediatric Tumors</h4>
+        <ul>
+            <li><span class="emphasis">Hemangiomas:</span> most common neoplasms of infancy</li>
+            <li><span class="emphasis">Neuroblastoma:</span> most common malignant neoplasm in infants <1 year
+                <ul>
+                    <li>Origin: neural crest (40% adrenal medulla, sympathetic chain)</li>
+                    <li>Secretes catecholamines → metabolites (VMA/HVA) used for screening</li>
+                    <li><span class="emphasis">Homer-Wright pseudorosettes:</span> characteristic histological feature</li>
+                </ul>
+            </li>
+            <li><span class="emphasis">Retinoblastoma:</span> most common primary intraocular malignancy in children
+                <ul>
+                    <li>Location: posterior retina</li>
+                    <li><span class="emphasis">Flexner-Wintersteiner rosettes:</span> characteristic feature</li>
+                    <li>Presentation: poor vision, strabismus, "cat's eye reflex", pain</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h4>II. Wilms Tumor (Nephroblastoma)</h4>
+        <ul>
+            <li>Most common primary kidney tumor in children (ages 2-5 years)</li>
+            <li>Large, solitary, well-circumscribed mass (10% bilateral/multicentric)</li>
+            <li><span class="emphasis">Nephrogenic rests:</span> precursor lesions</li>
+            <li>Components: blasternal (small round blue cells), epithelial, stromal elements</li>
+        </ul>
+
+        <h4>III. Wilms Tumor Associated Syndromes</h4>
+        <ol>
+            <li><span class="emphasis">WAGR syndrome:</span> Wilms tumor, Aniridia, Genital abnormalities, mental Retardation</li>
+            <li><span class="emphasis">Denys-Drash syndrome (DDS):</span> gonadal dysgenesis, early nephropathy → renal failure + Wilms tumor</li>
+            <li><span class="emphasis">Beckwith-Wiedemann syndrome (BWS):</span> macrophages, hypoglycemia, organomegaly, renal cysts, Wilms tumor</li>
+        </ol>
+
+        <div class="note-box">
+            <h4>💡 Note</h4>
+            <p>Malignant neoplasms = 2nd most common cause of death in children 4-14 years (after accidents)</p>
+            <p>Wilms tumor prognosis generally very good with nephrectomy + chemotherapy</p>
+        </div>
+
+        <!-- ENVIRONMENTAL DISEASES -->
+        <h2>📘 ENVIRONMENTAL DISEASES</h2>
+        <p class="page-ref">📄 Page 3-4</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <div class="mechanism-box">
+            <h4>Environmental Disease Definition</h4>
+            <p><span class="emphasis">Environmental disease:</span> disorders from chemical/physical agent exposure in ambient, workplace, personal environments</p>
+            <p>Includes nutritional diseases</p>
+        </div>
+
+        <h4>I. Xenobiotic Metabolism</h4>
+        <ul>
+            <li><span class="emphasis">Xenobiotics:</span> exogenous chemicals absorbed via inhalation, ingestion, skin contact</li>
+            <li><span class="emphasis">Phase I reactions:</span> hydrolysis, oxidation, reduction (cytochrome P-450 system)</li>
+            <li><span class="emphasis">Phase II reactions:</span> glucuronidation, sulfation, methylation, glutathione conjugation</li>
+            <li>P-450 system most active in liver endoplasmic reticulum</li>
+        </ul>
+
+        <h4>II. Common Environmental Pollutants</h4>
+        <ul>
+            <li><span class="emphasis">Ozone:</span> from sunlight + nitrogen oxides (auto exhaust)
+                <ul>
+                    <li>Effects: decreased lung function, increased airway reactivity, inflammation</li>
+                </ul>
+            </li>
+            <li><span class="emphasis">Sulfur dioxide, particles, acid aerosols:</span> coal/oil power plants</li>
+            <li><span class="emphasis">Carbon monoxide (CO):</span> systemic asphyxiant
+                <ul>
+                    <li>Hemoglobin affinity: 200x greater for CO than O₂</li>
+                    <li>Symptoms: hypoxia at 20-30% saturation, unconsciousness/death at 60-70%</li>
+                    <li>Cherry-red skin in light-skinned people (carboxyhemoglobin)</li>
+                </ul>
+            </li>
+        </ul>
+
+        <!-- TOXIC METALS -->
+        <h2>📘 TOXIC METALS & CHEMICALS</h2>
+        <p class="page-ref">📄 Page 4</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <h4>I. Lead Toxicity</h4>
+        <ul>
+            <li>Binds sulfhydryl groups, interferes with calcium metabolism</li>
+            <li>Distribution: 80-85% to teeth/bone (half-life 20-30 years), 5-10% in blood</li>
+            <li>Children absorb >50% from food (vs 15% in adults)</li>
+            <li>Hematologic effects:
+                <ul>
+                    <li>Inhibits aminolevulinic acid dehydratase and delta ferrochelatase</li>
+                    <li>Impaired iron incorporation → microcytic hypochromic anemia</li>
+                </ul>
+            </li>
+            <li>Neurologic: brain damage in children</li>
+            <li>Skeletal: "lead lines" in epiphyses from increased bone density</li>
+        </ul>
+
+        <h4>II. Other Toxic Metals</h4>
+        <ul>
+            <li><span class="emphasis">Mercury:</span> binds sulfhydryl groups → CNS, GI, kidney damage
+                <ul>
+                    <li>Sources: contaminated fish, dental amalgams</li>
+                </ul>
+            </li>
+            <li><span class="emphasis">Arsenic:</span> interferes with cellular metabolism → GI, nervous system, skin, heart toxicity
+                <ul>
+                    <li>Chronic: hyperpigmentation, hyperkeratosis → basal/squamous cell carcinomas</li>
+                </ul>
+            </li>
+            <li><span class="emphasis">Cadmium:</span> kidney/lung toxicity via ROS → obstructive lung disease, kidney damage, skeletal abnormalities</li>
+        </ul>
+
+        <h4>III. Organic Compounds</h4>
+        <ul>
+            <li><span class="emphasis">Polycyclic hydrocarbons:</span> from coal/gas combustion → lung/bladder cancer</li>
+            <li><span class="emphasis">Organochlorines (PCBs, dioxin):</span> chloracne (folliculitis, acneiform dermatosis)</li>
+            <li><span class="emphasis">Vinyl chloride:</span> angiosarcoma of liver</li>
+        </ul>
+
+        <div class="mnemonic-box">
+            <h4>🅰️ Mnemonic: Lead Poisoning Effects</h4>
+            <p><span class="emphasis">LEAD PAINT:</span></p>
+            <p>L - Lines in bones (lead lines)</p>
+            <p>E - Encephalopathy</p>
+            <p>A - Abdominal colic</p>
+            <p>D - Drop (wrist/foot)</p>
+            <p>P - Peripheral neuropathy</p>
+            <p>A - Anemia (microcytic)</p>
+            <p>I - Increased density on X-ray</p>
+            <p>N - Nephropathy</p>
+            <p>T - Teeth (lead deposition)</p>
+        </div>
+
+        <!-- TOBACCO & ALCOHOL -->
+        <h2>📘 TOBACCO & ALCOHOL EFFECTS</h2>
+        <p class="page-ref">📄 Page 5</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <h4>I. Tobacco Effects</h4>
+        <ul>
+            <li>Most common exogenous cause of human cancers (90% of lung cancers)</li>
+            <li>Most important cause of preventable human death</li>
+            <li>Mechanisms: direct irritant effect, carcinogenesis, atherosclerosis</li>
+            <li>Maternal smoking: increased spontaneous abortions, preterm births</li>
+        </ul>
+
+        <h4>II. Alcohol Metabolism</h4>
+        <ul>
+            <li>Enzyme systems: alcohol dehydrogenase (main), cytochrome P-450, catalase (5%)</li>
+            <li>Alcohol oxidation → decreased NAD+ → impaired fatty acid oxidation → fatty liver</li>
+            <li>Increased NADH/NAD+ ratio → lactic acidosis</li>
+        </ul>
+
+        <h4>III. Alcohol-Related Diseases</h4>
+        <ul>
+            <li><span class="emphasis">Acute:</span> CNS effects, reversible hepatic/gastric injuries</li>
+            <li><span class="emphasis">Chronic:</span> gastritis/ulcer bleeding, peripheral neuropathy, cardiomyopathy, pancreatitis</li>
+            <li>Liver: fatty liver → alcoholic hepatitis → cirrhosis → portal hypertension → hepatocellular carcinoma</li>
+            <li>Thiamine deficiency → peripheral neuropathies, Wernicke-Korsakoff syndrome</li>
+            <li>Cancer risk: oral cavity, larynx, esophagus (greatly increased with smoking)</li>
+        </ul>
+
+        <!-- DRUG INJURIES -->
+        <h2>📘 DRUG INJURIES & ADVERSE EFFECTS</h2>
+        <p class="page-ref">📄 Page 6-7</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <h4>I. Adverse Drug Reactions (ADRs)</h4>
+        <ul>
+            <li>Affect 7-8% of hospitalized patients (10% fatal)</li>
+            <li>Range from anti-neoplastic agents to common drugs (tetracyclines, estrogens, acetaminophen, aspirin)</li>
+        </ul>
+
+        <h4>II. Specific Drug Toxicities</h4>
+        <ul>
+            <li><span class="emphasis">Menopausal Hormone Therapy (MHT):</span>
+                <ul>
+                    <li>Increased breast cancer risk after 5-6 years (combination)</li>
+                    <li>Increased stroke, venous thromboembolism risk</li>
+                    <li>Possible protection against atherosclerosis in younger women</li>
+                </ul>
+            </li>
+            <li><span class="emphasis">Oral Contraceptives (OCs):</span>
+                <ul>
+                    <li>Increased venous thrombosis, pulmonary embolism risk</li>
+                    <li>Protective against endometrial/ovarian cancers</li>
+                    <li>Increased cervical cancer risk with HPV</li>
+                </ul>
+            </li>
+            <li><span class="emphasis">Acetaminophen:</span>
+                <ul>
+                    <li>Metabolism: glucuronidation/sulfation (major), P-450 → NAPQI (<5%)</li>
+                    <li>Toxicity: NAPQI accumulation → centrilobular hepatic necrosis</li>
+                    <li>Treatment: N-acetylcysteine (restores glutathione)</li>
+                </ul>
+            </li>
+            <li><span class="emphasis">Aspirin:</span>
+                <ul>
+                    <li>Respiratory alkalosis → metabolic acidosis</li>
+                    <li>Chronic toxicity (salicylism): headache, tinnitus, confusion, GI disturbances</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h4>III. Common Adverse Drug Reactions</h4>
+        <table>
+            <thead>
+                <tr>
+                    <th>Reaction</th>
+                    <th>Major Offenders</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Blood Dyscrasias</td>
+                    <td>Anti-neoplastics, chloramphenicol</td>
+                </tr>
+                <tr>
+                    <td>Cutaneous Reactions</td>
+                    <td>Sulfonamides, hydantoins, antibiotics</td>
+                </tr>
+                <tr>
+                    <td>Cardiac Toxicity</td>
+                    <td>Doxorubicin, daunorubicin (cardiomyopathy)</td>
+                </tr>
+                <tr>
+                    <td>Renal Damage</td>
+                    <td>Aminoglycosides, cyclosporine, phenacetin</td>
+                </tr>
+                <tr>
+                    <td>Pulmonary Toxicity</td>
+                    <td>Nitrofurantoin, bleomycin, busulfan</td>
+                </tr>
+                <tr>
+                    <td>Hepatic Injury</td>
+                    <td>Halothane, isoniazid, acetaminophen, chlorpromazine</td>
+                </tr>
+                <tr>
+                    <td>Drug-induced Lupus</td>
+                    <td>Hydralazine, procainamide</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- PHYSICAL INJURY & BURNS -->
+        <h2>📘 PHYSICAL INJURY & BURNS</h2>
+        <p class="page-ref">📄 Page 8-9</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <h4>I. Types of Physical Injury</h4>
+        <ul>
+            <li><span class="emphasis">Abrasion:</span> scraping/rubbing skin surface</li>
+            <li><span class="emphasis">Contusion (bruise):</span> blunt trauma → vessel damage + blood extravasation</li>
+            <li><span class="emphasis">Laceration:</span> tear from blunt object (intact bridging vessels, jagged edges)</li>
+            <li><span class="emphasis">Incised wound:</span> sharp instrument (severed bridging vessels)</li>
+            <li><span class="emphasis">Puncture wound:</span> long narrow instrument (penetrating/perforating)</li>
+        </ul>
+
+        <h4>II. Burn Classification</h4>
+        <table>
+            <thead>
+                <tr>
+                    <th>Type</th>
+                    <th>Depth</th>
+                    <th>Appearance</th>
+                    <th>Sensation</th>
+                    <th>Healing</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>First Degree</td>
+                    <td>Epidermis only</td>
+                    <td>Red</td>
+                    <td>Painful</td>
+                    <td>Few days</td>
+                </tr>
+                <tr>
+                    <td>Second Degree (Superficial)</td>
+                    <td>Superficial dermis</td>
+                    <td>Red, clear blisters</td>
+                    <td>Painful</td>
+                    <td>2-3 weeks</td>
+                </tr>
+                <tr>
+                    <td>Second Degree (Deep)</td>
+                    <td>Deep dermis</td>
+                    <td>White with red areas</td>
+                    <td>Painful</td>
+                    <td>Weeks</td>
+                </tr>
+                <tr>
+                    <td>Third Degree</td>
+                    <td>Full thickness</td>
+                    <td>White, brown</td>
+                    <td>Painless</td>
+                    <td>Excision + graft</td>
+                </tr>
+                <tr>
+                    <td>Fourth Degree</td>
+                    <td>Muscle/bone</td>
+                    <td>Brown, charred</td>
+                    <td>Painless</td>
+                    <td>Excision + graft</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h4>III. Burn Complications</h4>
+        <ul>
+            <li>>20% body surface: fluid shift → hypovolemic shock</li>
+            <li>>50% body surface: grave prognosis</li>
+            <li>Leading cause of death: sepsis (often Pseudomonas aeruginosa)</li>
+            <li>>40% body surface: metabolic rate approaches 2x normal</li>
+        </ul>
+
+        <!-- NUTRITIONAL DEFICIENCIES -->
+        <h2>📘 NUTRITIONAL DEFICIENCIES</h2>
+        <p class="page-ref">📄 Page 10</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <h4>I. Types of Malnutrition</h4>
+        <ul>
+            <li><span class="emphasis">Primary malnutrition:</span> components missing from diet</li>
+            <li><span class="emphasis">Secondary malnutrition:</span> adequate intake but malabsorption, impaired use, excess losses, increased requirements</li>
+        </ul>
+
+        <h4>II. Marasmus vs Kwashiorkor</h4>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Marasmus</th>
+                    <th>Kwashiorkor</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Caloric Intake</td>
+                    <td>Decreased</td>
+                    <td>Normal</td>
+                </tr>
+                <tr>
+                    <td>Protein Intake</td>
+                    <td>Decreased</td>
+                    <td>Decreased</td>
+                </tr>
+                <tr>
+                    <td>Edema</td>
+                    <td>Absent</td>
+                    <td>Present</td>
+                </tr>
+                <tr>
+                    <td>Muscle Wasting</td>
+                    <td>Present</td>
+                    <td>Minimal</td>
+                </tr>
+                <tr>
+                    <td>Subcutaneous Fat</td>
+                    <td>Lost</td>
+                    <td>Preserved</td>
+                </tr>
+                <tr>
+                    <td>Serum Albumin</td>
+                    <td>Normal/slightly ↓</td>
+                    <td>Markedly ↓</td>
+                </tr>
+                <tr>
+                    <td>Hepatomegaly</td>
+                    <td>Absent</td>
+                    <td>Present (fatty)</td>
+                </tr>
+                <tr>
+                    <td>Skin Changes</td>
+                    <td>Absent</td>
+                    <td>"Flaky paint" dermatitis</td>
+                </tr>
+                <tr>
+                    <td>Prognosis</td>
+                    <td>Excellent</td>
+                    <td>Poor</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="note-box">
+            <h4>💡 Note</h4>
+            <p>Kwashiorkor: from Ga language (Ghana) - illness in baby after arrival of another child</p>
+            <p>Marasmus: anemia, multivitamin deficiencies, T-cell immune deficiency</p>
+        </div>
+
+        <!-- VITAMIN DEFICIENCIES -->
+        <h2>📘 VITAMIN DEFICIENCIES</h2>
+        <p class="page-ref">📄 Page 11-13</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <h4>I. Vitamin A (Retinol)</h4>
+        <ul>
+            <li>Functions: vision maintenance, cell growth/differentiation, lipid metabolism</li>
+            <li>Sources: liver, fish, eggs, milk, butter, β-carotene (converted to vitamin A)</li>
+            <li>Storage: 90% in liver (perisinusoidal stellate cells)</li>
+            <li>Visual pigments: rhodopsin (rods), iodopsins (cones)</li>
+            <li>Deficiency: night blindness, xerophthalmia, squamous metaplasia, immune deficiency</li>
+            <li>Toxicity: headache, vomiting, bone/joint pain</li>
+        </ul>
+
+        <h4>II. Vitamin Deficiencies Summary</h4>
+        <table>
+            <thead>
+                <tr>
+                    <th>Vitamin</th>
+                    <th>Functions</th>
+                    <th>Deficiency Syndrome</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>A (Retinol)</td>
+                    <td>Vision, epithelial maintenance, immunity</td>
+                    <td>Night blindness, xerophthalmia</td>
+                </tr>
+                <tr>
+                    <td>D</td>
+                    <td>Calcium/phosphorus absorption, bone mineralization</td>
+                    <td>Rickets (children), osteomalacia (adults)</td>
+                </tr>
+                <tr>
+                    <td>E</td>
+                    <td>Antioxidant, free radical scavenger</td>
+                    <td>Spinocerebellar degeneration</td>
+                </tr>
+                <tr>
+                    <td>K</td>
+                    <td>Cofactor for coagulation factors II, VII, IX, X</td>
+                    <td>Bleeding diathesis</td>
+                </tr>
+                <tr>
+                    <td>B₁ (Thiamine)</td>
+                    <td>Coenzyme in decarboxylation</td>
+                    <td>Beriberi, Wernicke-Korsakoff</td>
+                </tr>
+                <tr>
+                    <td>B₂ (Riboflavin)</td>
+                    <td>FMN/FAD cofactors</td>
+                    <td>Cheilosis, stomatitis, glossitis</td>
+                </tr>
+                <tr>
+                    <td>B₃ (Niacin)</td>
+                    <td>NAD/NADP in redox reactions</td>
+                    <td>Pellagra (3 Ds: dementia, dermatitis, diarrhea)</td>
+                </tr>
+                <tr>
+                    <td>B₆ (Pyridoxine)</td>
+                    <td>Coenzyme in intermediary reactions</td>
+                    <td>Dermatitis, peripheral neuropathy</td>
+                </tr>
+                <tr>
+                    <td>B₁₂ (Cobalamin)</td>
+                    <td>Folate metabolism, DNA synthesis, myelin maintenance</td>
+                    <td>Megaloblastic anemia, combined system disease</td>
+                </tr>
+                <tr>
+                    <td>C (Ascorbic acid)</td>
+                    <td>Hydroxylation reactions, collagen synthesis</td>
+                    <td>Scurvy</td>
+                </tr>
+                <tr>
+                    <td>B₉ (Folate)</td>
+                    <td>One-carbon unit transfer, DNA synthesis</td>
+                    <td>Megaloblastic anemia, neural tube defects</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="mnemonic-box">
+            <h4>🅰️ Mnemonic: Vitamin B Deficiencies</h4>
+            <p><span class="emphasis">THE BEAST:</span></p>
+            <p>T - Thiamine (B₁) → Beriberi</p>
+            <p>H - " "</p>
+            <p>E - " "</p>
+            <p>B - B₂ (Riboflavin) → Cheilosis, Glossitis</p>
+            <p>E - " "</p>
+            <p>A - B₃ (Niacin) → Pellagra (3 Ds)</p>
+            <p>S - B₆ (Pyridoxine) → Neuropathy, Dermatitis</p>
+            <p>T - B₁₂ → Megaloblastic anemia, Neurologic symptoms</p>
+        </div>
+
+        <!-- OBESITY -->
+        <h2>📘 OBESITY & METABOLIC SYNDROME</h2>
+        <p class="page-ref">📄 Page 14-15</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <div class="mechanism-box">
+            <h4>Obesity Definition</h4>
+            <p><span class="emphasis">Obesity:</span> increased body weight from adipose tissue accumulation causing adverse health effects</p>
+            <p>Disorder of energy balance</p>
+        </div>
+
+        <h4>I. BMI Classification</h4>
+        <ul>
+            <li>Normal: 18.5-25 kg/m²</li>
+            <li>Overweight: 25-30 kg/m²</li>
+            <li>Obese: >30 kg/m²</li>
+            <li>Severe (morbid) obesity: >40 kg/m²</li>
+        </ul>
+
+        <h4>II. Fat Distribution</h4>
+        <ul>
+            <li><span class="emphasis">Android (apple-shaped):</span> WHR >0.8 (women), >1.0 (men) - higher health risk</li>
+            <li><span class="emphasis">Gynoid (pear-shaped):</span> WHR <0.8 (women), <1.0 (men)</li>
+        </ul>
+
+        <h4>III. Adipokines</h4>
+        <ul>
+            <li><span class="emphasis">Leptin:</span> regulates appetite, energy expenditure
+                <ul>
+                    <li>Stimulates POMC/CART neurons, inhibits NPY/AGRP neurons</li>
+                </ul>
+            </li>
+            <li><span class="emphasis">Adiponectin:</span> "fat-burning molecule", anti-diabetic, anti-inflammatory, cardioprotective</li>
+            <li>Proinflammatory cytokines: IL-6, TNF-α from adipose tissue</li>
+        </ul>
+
+        <h4>IV. Hormonal Regulation</h4>
+        <ul>
+            <li><span class="emphasis">Ghrelin:</span> orexigenic (stomach, hypothalamus) → stimulates NPY/AgRP neurons</li>
+            <li><span class="emphasis">Peptide YY (PYY):</span> anorexigenic (ileum/colon) → stimulates POMC/CART neurons</li>
+            <li>GI hormones: cholecystokinin induces satiety</li>
+        </ul>
+
+        <h4>V. Obesity Complications</h4>
+        <ul>
+            <li>Hypertriglyceridemia, low HDL → coronary artery disease risk</li>
+            <li>Hepatic steatosis → nonalcoholic fatty liver disease</li>
+            <li>Cholelithiasis: 6x more common in obese</li>
+            <li>Hypoventilation syndrome (pickwickian syndrome)</li>
+            <li>Metabolic syndrome: abdominal obesity + hyperglycemia, insulin resistance, dyslipidemia, hypertension</li>
+            <li>Cancer: 20% of cancer deaths in women, 14% in men</li>
+        </ul>
+
+        <!-- OBESITY DRUGS -->
+        <h2>📘 OBESITY DRUGS</h2>
+        <p class="page-ref">📄 Page 16</p>
+
+        <h3>🔹 Concise Summary:</h3>
+
+        <h4>I. Drug Classes for Obesity</h4>
+        <table>
+            <thead>
+                <tr>
+                    <th>Class</th>
+                    <th>Examples</th>
+                    <th>Mechanism</th>
+                    <th>Adverse Effects</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Anorexiants</td>
+                    <td>Phentermine, Diethylpropion</td>
+                    <td>↑ Norepinephrine/dopamine release → ↓ appetite</td>
+                    <td>Dry mouth, headache, insomnia, constipation</td>
+                </tr>
+                <tr>
+                    <td>Lipase Inhibitors</td>
+                    <td>Orlistat</td>
+                    <td>Inhibits gastric/pancreatic lipases → ↓ fat absorption (30%)</td>
+                    <td>Oily spotting, flatulence, fecal urgency</td>
+                </tr>
+                <tr>
+                    <td>Serotonin Agonists</td>
+                    <td>Lorcaserin</td>
+                    <td>5-HT<sub>2C</sub> receptor activation → ↓ appetite</td>
+                    <td>Nausea, headache, dizziness, constipation</td>
+                </tr>
+                <tr>
+                    <td>Combination Drugs</td>
+                    <td>Phentermine/Topiramate</td>
+                    <td>Appetite suppression + multiple mechanisms</td>
+                    <td>Birth defects, paresthesias, suicidal ideation, hypokalemia</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="highlight">
+            <p><span class="emphasis">Key Takeaway:</span> Pediatric diseases, environmental exposures, and nutritional disorders represent critical areas of pathology with distinct mechanisms and clinical presentations. Understanding developmental abnormalities, toxin effects, and nutritional deficiencies provides essential knowledge for diagnosing and managing these diverse conditions across all age groups.</p>
+        </div>
+
+    </div>
+</body>
+</html>
